@@ -1,0 +1,84 @@
+@use "sass:map";
+@import "./src/style/pages/all";
+
+.register {
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f8f9fa;
+.register__link{
+    color: map.get($theme-colors, "main");
+}
+  &__container {
+    background: #fff;
+    padding: 32px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+  }
+
+  &__title {
+    font-weight: 600;
+    color: map.get($theme-colors, "normal-text");
+    margin-bottom: 24px;
+    text-align: center;
+  }
+
+  &__form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  &__form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  &__label {
+    font-size: 14px;
+    font-weight: 500;
+    color: map.get($theme-colors, "main");
+  }
+
+  &__button {
+    height: 46px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #ffffff;
+    background: map.get($theme-colors, "main");
+    border-radius: 4px;
+    cursor: pointer;
+    border: none;
+
+    &:hover {
+      background-color: map.get($theme-colors, "hover");
+    }
+  }
+
+  &__password-container {
+    display: flex;
+    align-items: center;
+    position: relative;
+  }
+
+  &__toggle-password {
+    position: absolute;
+    right: 10px;
+    background: none;
+    border: none;
+    color: #007bff;
+    cursor: pointer;
+    font-size: 14px;
+  }
+
+  &__error {
+    color: red;
+    font-size: 14px;
+    margin-bottom: 12px;
+    text-align: center;
+  }
+}
