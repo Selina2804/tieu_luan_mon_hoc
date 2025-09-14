@@ -113,13 +113,9 @@ report/2200002020_DaoHoangTu_22DTH2A_TieuLuan
 > - Cấu trúc hệ thống
 > - Kết luận
 
----
 
-##  Ghi chú
 
-- Đảm bảo MongoDB đang chạy (cục bộ hoặc MongoDB Atlas)
-- Không cần nộp file `.env` thật – chỉ cần mô tả cấu trúc như trên
-- Kiểm tra kỹ `npm install` không lỗi trước khi chạy
+
 
 
 
